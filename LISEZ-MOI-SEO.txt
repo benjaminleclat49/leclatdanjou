@@ -1,0 +1,25 @@
+L’ÉCLAT D’ANJOU — ACCUEIL DE NOËL + SEO LOCAL
+
+CONTENU
+- index.html : accueil conservé, avec liens vers les secteurs.
+- 5 pages de services : vitres, vérandas, volets/menuiseries, terrasses, remise en état.
+- 13 pages locales avec contenus différenciés : La Cornuaille, Candé, Segré-en-Anjou Bleu, Bécon-les-Granits, Erdre-en-Anjou, Val d’Erdre-Auxence, Angrie, Challain-la-Potherie, Saint-Augustin-des-Bois, Saint-Sigismond, Saint-Mars-la-Jaille, Le Pin, Angers.
+- Sitemap et robots.txt mis à jour pour https://leclat-danjou.fr/.
+
+IMPORTANT
+Les pages locales décrivent des demandes susceptibles d’être étudiées ; elles ne prétendent pas qu’une agence existe dans chaque commune. Les déplacements sont à confirmer. Conservez uniquement les secteurs que vous souhaitez réellement desservir.
+
+PUBLICATION
+1. Sauvegardez le dépôt GitHub actuel.
+2. Fusionnez les fichiers en conservant toutes les images, scripts, styles et autres pages existantes.
+3. Vérifiez le domaine et testez formulaire, widget d’avis, boutons téléphone, navigation mobile et images.
+4. Soumettez le sitemap dans Google Search Console.
+
+Le référencement n’est pas garanti : contrôlez les résultats dans Search Console et ajustez les pages selon les demandes réelles.
+
+
+STRUCTURE DES PAGES LOCALES
+Les pages locales sont rangées dans /secteurs/ (ex. https://leclat-danjou.fr/secteurs/angrie.html). Le sitemap.xml, les liens internes et les URL canoniques ont été alignés sur cette structure.
+
+
+Navigation ajoutée : rubrique « Secteurs » dans le menu principal, menant à /secteurs/ qui liste les 13 pages locales. Le sitemap inclut cette page récapitulative.

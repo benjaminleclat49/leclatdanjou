@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Déclaration du sitemap
-Sitemap: https://leclatdanjou.fr/sitemap.xml
+Sitemap: https://leclat-danjou.fr/sitemap.xml
